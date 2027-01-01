@@ -26,6 +26,7 @@
     'student-reporter-15': doc('Student Reporter, Vol. 65 Issue 15', 'student-reporter-15', 2),
     'pgi-script': doc('PGI: Between Struggle and Hope', 'pgi-script', 16),
     'her-eyes-tell': doc('Her Eyes Tell', 'her-eyes-tell', 4),
+    'jaspinder-kaur-cv': doc('Jaspinder Kaur, CV', 'jaspinder-kaur-cv', 1),
     'sleepo': images('SLEEPO', [
       ['sleepo-emotional', 'The Emotional Appeal'],
       ['sleepo-poetic', 'The Poetic Appeal'],

@@ -116,7 +116,7 @@ a { color: inherit; }
 .polaroid-clip { position: absolute; z-index: 2; right: 3%; top: -7%; width: 17%; aspect-ratio: 78 / 153; fill: #595959; transform: rotate(15deg); }
 .polaroid-pencil { position: absolute; left: 12%; top: 38%; width: 14%; aspect-ratio: 56 / 81; fill: var(--maroon); transform: rotate(15deg); }
 
-/* 2 and 12. Paper and maroon split */
+/* 2 and 13. Paper and maroon split */
 .split { display: grid; grid-template-columns: 1.6fr 1fr; }
 .split-main { padding: clamp(3rem, 7vw, 6rem) clamp(1.15rem, 5vw, 5rem); }
 .split-side { background: var(--maroon); color: #fff; padding: clamp(2rem, 4vw, 3.5rem) clamp(1.15rem, 2.6vw, 2.5rem); }
@@ -319,7 +319,23 @@ a { color: inherit; }
 .sheet-meta { color: var(--maroon); font-weight: 500; }
 .sheet h5 { font-size: 1.1rem; color: var(--maroon); margin-top: .4rem; }
 
-/* 12. Contact */
+/* 12. Dispatch */
+.dispatch { background: var(--pink); padding-block: clamp(3.5rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem); overflow: hidden; }
+.dispatch-grid { display: grid; grid-template-columns: 1.25fr minmax(18rem, 1fr); grid-template-rows: auto 1fr; gap: clamp(2.5rem, 5vw, 4rem) clamp(2rem, 6vw, 6rem); }
+.dispatch-lead { margin-top: 1.2rem; max-width: 17em; font: italic 400 clamp(1.6rem, 3.2vw, 2.8rem)/1.15 var(--serif); color: var(--maroon); text-wrap: balance; }
+.dispatch-hello { margin-top: 1.5rem; max-width: 30em; font-size: clamp(1.08rem, 1.6vw, 1.3rem); }
+.dispatch-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin-top: 1.8rem; }
+.cv-sheet { position: relative; background: #fff; grid-column: 2; grid-row: 1 / 3; align-self: start; margin-top: 2rem; display: block; transform: rotate(2.5deg); box-shadow: 0 10px 28px rgb(40 20 10 / .22); transition: transform .3s; }
+.cv-sheet:hover { transform: rotate(0); }
+.cv-sheet img { width: 100%; }
+.cv-sheet svg { position: absolute; z-index: 1; right: 8%; top: -5%; width: 11%; aspect-ratio: 78 / 153; fill: #8c8c8c; transform: rotate(15deg); }
+.career { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem clamp(1.5rem, 3vw, 2.5rem); align-content: start; }
+.career h3 { padding-bottom: .6rem; border-bottom: 1.5px solid var(--maroon); font: 700 1.9rem/1.05 var(--serif); letter-spacing: -.02em; color: var(--maroon); }
+.career li { margin-top: 1.1rem; line-height: 1.4; }
+.career h4 { font-size: 1.0625rem; line-height: 1.3; }
+.career-date { font-size: .92rem; font-weight: 500; color: var(--maroon); }
+
+/* 13. Contact */
 .contact h2 { text-align: center; }
 .contact-name { margin-top: clamp(2.5rem, 5vw, 4.5rem); font: italic 400 clamp(2.6rem, 5.4vw, 4.6rem)/1 var(--serif); letter-spacing: -.02em; color: var(--maroon); }
 .contact-roles { margin-top: .5rem; font: italic 400 clamp(1.25rem, 2.3vw, 2rem)/1.2 var(--serif); color: var(--maroon); }
@@ -376,6 +392,8 @@ a { color: inherit; }
   .book > div { display: block; }
   .tess-intro { grid-template-columns: 1fr; }
   .bubbles { font-size: .7rem; }
+  .cv-sheet { grid-row: 1; }
+  .career { grid-column: 1 / -1; }
 }
 
 /* Phone */
@@ -390,7 +408,7 @@ a { color: inherit; }
   .hero-hearts { left: -4.5rem; top: auto; bottom: 11.5rem; }
   .polaroid { position: relative; right: auto; top: auto; width: 66vw; max-width: 20rem; margin-top: .8rem; left: 1.4rem; padding: 4% 3.5% 0; transform: rotate(-7deg); }
   .polaroid figcaption { font-size: 1.25rem; }
-  .split, .skills-head, .bookbroke, .pr-grid, .film, .film.flip, .brands-head, .brand, .brand.tess { grid-template-columns: 1fr; }
+  .split, .skills-head, .bookbroke, .pr-grid, .film, .film.flip, .brands-head, .brand, .brand.tess, .dispatch-grid { grid-template-columns: 1fr; }
   .values > div { padding: 1.2rem 1.5rem; border-radius: 1.5rem; }
   .skill-cards { grid-template-columns: 1fr 1fr; gap: .8rem; }
   .skill-cards li, .skill-cards li:nth-child(n + 4) { grid-column: auto; padding: 1.2rem 1.1rem 1.4rem; }
@@ -430,6 +448,8 @@ a { color: inherit; }
   .book { grid-template-columns: 8rem 1fr; gap: 0 1.2rem; padding: 1rem; margin-top: 3rem; }
   .book > div { display: contents; }
   .tess-poster { width: 80%; margin-inline: auto; }
+  .cv-sheet { grid-column: 1; grid-row: auto; width: 82%; margin: 0 auto; }
+  .career { grid-template-columns: 1fr; }
   .contact h2 { text-align: left; }
   .viewer-bar { flex-wrap: wrap; } #viewer-title { flex: 1 1 55%; } #viewer-count { margin: 0; }
   .viewer-bar a, .viewer-bar button { flex: 1; text-align: center; }
